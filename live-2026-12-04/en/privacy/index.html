@@ -2,6 +2,16 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BBYQSSCNPN"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-BBYQSSCNPN');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('wa.me')>-1)gtag('event','whatsapp_click',{link_text:(a.innerText||a.getAttribute('aria-label')||'').trim().slice(0,60)});
+else if(h.indexOf('tel:')===0)gtag('event','phone_click',{link_text:(a.innerText||a.getAttribute('aria-label')||'').trim().slice(0,60)});
+else if(h.indexOf('mailto:')===0)gtag('event','email_click');},true);
+document.addEventListener('submit',function(e){if(e.target&&e.target.id==='form')gtag('event','generate_lead',{method:'whatsapp_form'});},true);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy | Alsayal Law Firm</title>
 <meta name="description" content="How Rakan Bin Majid Alsayal Law Firm handles your personal information when you use this website or contact us.">
@@ -309,7 +319,7 @@ html[lang="en"] .wa{left:auto;right:calc(18px + env(safe-area-inset-right,0px))}
   <li><strong>Direct contact:</strong> when you call, message us on WhatsApp or email us, we receive what you choose to share, such as your name, mobile number, the details of your matter and any documents.</li>
   <li><strong>Technical data:</strong> our hosting server keeps standard technical logs, such as IP address, browser type and time of visit, for security and to run the site. The site's font is loaded from Google Fonts, so Google receives your IP address when it loads.</li>
 </ul>
-<p>The site does not use cookies for tracking or advertising.</p>
+<p>The site uses Google Analytics to count visits and see which pages are read most, in aggregate; it sets cookies for that purpose only. We do not use cookies for advertising, and we do not link this measurement data to your identity.</p>
 
 <h2>How we use it</h2>
 <ul>
